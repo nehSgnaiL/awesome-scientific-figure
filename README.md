@@ -277,6 +277,22 @@ Scientific figures are essential for communicating research, yet strong examples
 
 ---
 
+<h3>2026-Weng-Sci Adv</h3>
+<img alt="Fig. 3" src="./figures/combination/sciadv.aeh6518-f3.jpg" width="1000" loading="lazy" decoding="async">
+
+<details markdown="1">
+<summary><b>Citation & Details</b></summary>
+
+**Citation (APA):** Weng, G., Kim, M., Ahn, Y. Y., & Moro, E. (2026). Beyond distance: mobility neural embeddings reveal visible and invisible barriers in urban space. *Science Advances*, 12(50), eaeh6518.
+
+**Link:** [[paper]](https://doi.org/10.1126/sciadv.aeh6518)
+
+**Tag:** `effect`
+
+</details>
+
+---
+
 ## Boxplot
 
 <h3>2022-Xu-CEUS</h3>
